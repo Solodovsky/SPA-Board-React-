@@ -1,0 +1,12 @@
+.root {
+  grid-column: 1 / -1;
+  margin-bottom: 0.25rem;
+
+  h1 {
+    margin: 0 0 0.35rem;
+    font-size: clamp(1.5rem, 4vw, 1.85rem);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--text-heading);
+  }
+}
